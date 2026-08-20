@@ -13,6 +13,30 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    .footer__legal-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 18px 0 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 0.75rem;
+      color: rgba(255, 255, 255, 0.55);
+      text-align: center;
+    }
+    .footer__legal-sep { color: rgba(255, 255, 255, 0.3); }
+    @media (max-width: 640px) { .footer__legal-sep--edge { display: none; } }
+    .footer__legal-bar a { color: inherit; transition: color 0.3s ease; }
+    .footer__legal-bar a:hover { color: #ffffff; text-decoration: underline; }
+    .footer__sign {
+      font-weight: 700;
+      color: #C5A880;
+      transition: color 0.3s ease;
+    }
+    .footer__sign:hover { color: #ffffff; }
+  </style>
 </head>
 <body>
 
@@ -503,9 +527,14 @@
         </div>
       </div>
 
-      <div class="footer__bottom">
-        <p>© <span id="year">2026</span> Dra. Amanda Siqueira — Todos os direitos reservados.</p>
-        <p>Registro <strong>CRO-SP 123.456</strong> · <a href="#">Política de Privacidade</a></p>
+      <div class="footer__legal-bar">
+        <span>© <span id="year">2026</span> Dra. Amanda Siqueira. Todos os direitos reservados. · CRO-SP 123.456</span>
+        <span class="footer__legal-sep footer__legal-sep--edge">|</span>
+        <a href="/politica-de-privacidade">Política de Privacidade</a>
+        <span class="footer__legal-sep">|</span>
+        <a href="/termos-de-uso">Termos de Uso</a>
+        <span class="footer__legal-sep footer__legal-sep--edge">|</span>
+        <span>Desenvolvido por <a class="footer__sign" href="https://masterwd.com.br" target="_blank" rel="noopener nofollow">Master Web Designer</a></span>
       </div>
     </div>
   </footer>
